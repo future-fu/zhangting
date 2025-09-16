@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f77c3c39-bbfa-4c10-8dc3-041bb52149f9" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MySQLUtil.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddl/1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddl/stock.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddl/stock_tj.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddl/stock_tj_insert.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddl/stock_zz.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dev/stock_dev.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dev/stock_zz.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/df_test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gongzonghao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/history_zz.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/insert_csv2mysql.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jijinchigu.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/online_qq.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/online_yinhang.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/online_zhuanzai.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/online_zz_tongji.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/online_zz_weixin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/start.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/txd.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/xx.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tongji.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/weixin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yeji_20210918.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/zhangting_lundong.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/qq.py" beforeDir="false" afterPath="$PROJECT_DIR$/qq.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yeji.py" beforeDir="false" afterPath="$PROJECT_DIR$/yeji.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yeji_2.py" beforeDir="false" afterPath="$PROJECT_DIR$/yeji_2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yeji_20210917.py" beforeDir="false" afterPath="$PROJECT_DIR$/yeji_20210917.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="1sQbHzaRssy0Ew44sGTBQzfXZZC" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DatabaseDriversLRU" value="mysql" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/ddl" />
+    <property name="settings.editor.selected.configurable" value="preferences.lookFeel" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\work\pythoncoding\zhangting\data" />
+      <recent name="C:\work\pythoncoding\zhangting" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\work\pythoncoding\zhangting\ddl" />
+      <recent name="C:\work\pythoncoding\zhangting" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.online_zz_weixin">
+    <configuration name="history_zz" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="zhangting" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/history_zz.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="insert_csv2mysql" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="zhangting" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/insert_csv2mysql.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="online_yinhang" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="zhangting" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/online_yinhang.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="online_zz_weixin" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="zhangting" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/online_zz_weixin.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="tongji" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="zhangting" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tongji.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.online_zz_weixin" />
+        <item itemvalue="Python.online_yinhang" />
+        <item itemvalue="Python.tongji" />
+        <item itemvalue="Python.insert_csv2mysql" />
+        <item itemvalue="Python.history_zz" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f77c3c39-bbfa-4c10-8dc3-041bb52149f9" name="Default Changelist" comment="" />
+      <created>1620807676495</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1620807676495</updated>
+      <workItem from="1620807710772" duration="4333000" />
+      <workItem from="1631003214254" duration="27093000" />
+      <workItem from="1631619174918" duration="10038000" />
+      <workItem from="1631779792581" duration="413000" />
+      <workItem from="1631790689175" duration="659000" />
+      <workItem from="1631861438184" duration="1709000" />
+      <workItem from="1631871125607" duration="17691000" />
+      <workItem from="1632292400480" duration="302000" />
+      <workItem from="1632293687546" duration="86163000" />
+      <workItem from="1633656596138" duration="44161000" />
+      <workItem from="1637841393377" duration="1234000" />
+      <workItem from="1639038871173" duration="13429000" />
+      <workItem from="1639807714257" duration="3209000" />
+      <workItem from="1639811258183" duration="1652000" />
+      <workItem from="1639813850297" duration="3348000" />
+      <workItem from="1640165790473" duration="1565000" />
+      <workItem from="1641452260580" duration="615000" />
+      <workItem from="1644482683700" duration="7090000" />
+      <workItem from="1644495323672" duration="905000" />
+      <workItem from="1644552341980" duration="21016000" />
+      <workItem from="1645004442928" duration="5512000" />
+      <workItem from="1645608260987" duration="3282000" />
+      <workItem from="1646026030135" duration="1198000" />
+      <workItem from="1646901497059" duration="2307000" />
+      <workItem from="1647852144278" duration="7844000" />
+      <workItem from="1648025204051" duration="3448000" />
+      <workItem from="1648030604910" duration="6354000" />
+      <workItem from="1648181224894" duration="2036000" />
+      <workItem from="1650017272582" duration="45750000" />
+      <workItem from="1651737291720" duration="19224000" />
+      <workItem from="1652964028415" duration="1763000" />
+      <workItem from="1653358236731" duration="11000" />
+    </task>
+    <task id="LOCAL-00001" summary="cc">
+      <created>1631875127503</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1631875127503</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="2" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="cc" />
+    <option name="LAST_COMMIT_MESSAGE" value="cc" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="684" y="282" key="#Inspections" timestamp="1644483926337">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="684" y="282" key="#Inspections/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1644483926337" />
+    <state width="1655" height="343" key="GridCell.Tab.0.bottom" timestamp="1653042740830">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1655" height="343" key="GridCell.Tab.0.bottom/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1653042740830" />
+    <state width="1655" height="236" key="GridCell.Tab.0.bottom/0.0.1920.1040/1920.0.1920.1040@1920.0.1920.1040" timestamp="1650972327405" />
+    <state width="1877" height="258" key="GridCell.Tab.0.bottom/0.0.1920.1040@0.0.1920.1040" timestamp="1644994850876" />
+    <state width="1655" height="343" key="GridCell.Tab.0.center" timestamp="1653042740830">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1655" height="343" key="GridCell.Tab.0.center/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1653042740830" />
+    <state width="1655" height="236" key="GridCell.Tab.0.center/0.0.1920.1040/1920.0.1920.1040@1920.0.1920.1040" timestamp="1650972327405" />
+    <state width="1877" height="258" key="GridCell.Tab.0.center/0.0.1920.1040@0.0.1920.1040" timestamp="1644994850875" />
+    <state width="1655" height="343" key="GridCell.Tab.0.left" timestamp="1653042740829">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1655" height="343" key="GridCell.Tab.0.left/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1653042740829" />
+    <state width="1655" height="236" key="GridCell.Tab.0.left/0.0.1920.1040/1920.0.1920.1040@1920.0.1920.1040" timestamp="1650972327405" />
+    <state width="1877" height="258" key="GridCell.Tab.0.left/0.0.1920.1040@0.0.1920.1040" timestamp="1644994850875" />
+    <state width="1655" height="343" key="GridCell.Tab.0.right" timestamp="1653042740830">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state width="1655" height="343" key="GridCell.Tab.0.right/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1653042740830" />
+    <state width="1655" height="236" key="GridCell.Tab.0.right/0.0.1920.1040/1920.0.1920.1040@1920.0.1920.1040" timestamp="1650972327405" />
+    <state width="1877" height="258" key="GridCell.Tab.0.right/0.0.1920.1040@0.0.1920.1040" timestamp="1644994850876" />
+    <state x="636" y="285" width="596" height="584" key="find.popup" timestamp="1652346376548">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="636" y="285" width="596" height="584" key="find.popup/0.0.1920.1040/1920.0.1920.1040@0.0.1920.1040" timestamp="1652346376548" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/zhangting$yeji_20210917.coverage" NAME="yeji_20210917 Coverage Results" MODIFIED="1632310347387" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$df_test.coverage" NAME="df_test Coverage Results" MODIFIED="1633944319089" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$online_zz_weixin.coverage" NAME="online_zz_weixin Coverage Results" MODIFIED="1653040276132" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$zhangting_lundong.coverage" NAME="zhangting_lundong Coverage Results" MODIFIED="1644825606159" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$weixin.coverage" NAME="weixin Coverage Results" MODIFIED="1650880959068" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$qq.coverage" NAME="qq Coverage Results" MODIFIED="1652343920052" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$online_zz_tongji.coverage" NAME="online_zz_tongji Coverage Results" MODIFIED="1652346948566" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$gongzonghao.coverage" NAME="gongzonghao Coverage Results" MODIFIED="1646912297984" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$history_zz.coverage" NAME="history_zz Coverage Results" MODIFIED="1652347786809" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$t2.coverage" NAME="t2 Coverage Results" MODIFIED="1633080104939" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$tongji.coverage" NAME="tongji Coverage Results" MODIFIED="1652355404688" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$t3.coverage" NAME="t3 Coverage Results" MODIFIED="1633093427347" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$online_qq.coverage" NAME="online_qq Coverage Results" MODIFIED="1650971716833" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$online_zhuanzai.coverage" NAME="online_zhuanzai Coverage Results" MODIFIED="1650968504515" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$yeji.coverage" NAME="yeji Coverage Results" MODIFIED="1650533883873" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$online_yinhang.coverage" NAME="online_yinhang Coverage Results" MODIFIED="1652964037627" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$insert_csv2mysql.coverage" NAME="insert_csv2mysql Coverage Results" MODIFIED="1652350184104" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$limitup.coverage" NAME="limitup Coverage Results" MODIFIED="1631003309614" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$jijinchigu.coverage" NAME="jijinchigu Coverage Results" MODIFIED="1633922341668" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$yeji_20210918.coverage" NAME="yeji_20210918 Coverage Results" MODIFIED="1633944103270" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$yeji_2.coverage" NAME="yeji_2 Coverage Results" MODIFIED="1645529177619" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/zhangting$t1.coverage" NAME="t1 Coverage Results" MODIFIED="1620808751580" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>

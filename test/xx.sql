@@ -1,0 +1,1 @@
+SELECT CODE,dt,a.* FROM stock_tj_rs a ORDER BY CODE,dt LIMIT 0, 1000;
